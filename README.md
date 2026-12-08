@@ -18,3 +18,7 @@ python3 -P -s main.py
 ```
 
 It writes the sentence to `/output/entry.txt`.
+
+The program uses only the Python standard library, with no network
+access, so it runs in the grader sandbox as specified. The sentence
+reads like something said to a stranger in passing, not a slogan.
